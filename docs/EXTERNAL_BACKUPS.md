@@ -6,7 +6,7 @@ The production database is backed up independently of Supabase through GitHub Ac
 
 Each run uses PostgreSQL-native tools against the production connection string:
 
-- `pg_dump` creates a custom-format database dump containing the schema, data, functions, triggers, views, indexes, constraints, sequences and RLS policies.
+- `pg_dump` creates a custom-format database dump containing the schema, data, functions, triggers, views, indexes, constraints, sequences, RLS policies and object grants. Archives from workflow versions before v3 omit object grants.
 - `pg_dumpall --roles-only --no-role-passwords` records recreatable role definitions without exporting password hashes.
 - A metadata file records the timestamp, production project reference, format, workflow version and Git SHA.
 - The archive is gzip-compressed, encrypted with GPG AES-256 using a GitHub Secret, and accompanied by a SHA-256 file.
