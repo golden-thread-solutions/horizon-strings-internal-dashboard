@@ -4,7 +4,8 @@
   "buildCommand": "npm run build",
   "git": {
     "deploymentEnabled": {
-      "codex/horizon-backup-retention-grants": false
+      "codex/horizon-backup-retention-grants": false,
+      "feat/authenticated-mcp-writes-20261106": false
     }
   }
 }
